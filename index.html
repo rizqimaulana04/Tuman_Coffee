@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoffeeHouse</title>
+
+    <!-- My CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- My Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Oswald&display=swap" rel="stylesheet">
+    <!--Font Awesome CDN-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <main>
+        <header class="navbar-container" id="navbar">
+            <nav class="nav-left">
+                <a id="hamburger-menu" href=""><ion-icon name="menu-outline"></ion-icon></a>
+                <ul>
+                    <li><a href="product.html">All products</a></li>
+                    <li><a href="#">Coffee</a>
+                        <div class="dropdown-icon">
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <ul class="submenu coffee">
+                            <h2>Coffee</h2>
+                            <li><a href="coffee.html">Shop all</a></li>
+                            <li><a href="trending_coffees.html">Trending coffees</a></li>
+                            <li><a href="#">Subcribe & Save</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Dessert</a>
+                        <div class="dropdown-icon">
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <ul class="submenu dessert">
+                            <h2>Dessert</h2>
+                            <li><a href="dessert.html">Shop all</a></li>
+                            <li><a href="ice_cream.html">Ice cream</a></li>
+                            <li><a href="cake.html">Cake</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="https://maps.app.goo.gl/yjBM7eN2c7zAbTp16">Location</a>
+                    </li>
+
+                </ul>
+            </nav>
+            <div class="logo">
+                <a href="index.html">C<img src="assets/img/logo-coffee.png" alt="">ffee</a>
+            </div>
+            <nav class="nav-right">
+                <ul>
+                    <li><a href="profile.html"><ion-icon name="person-outline"></ion-icon></a></li>
+                    <li><a href="#"><ion-icon name="search-outline"></ion-icon></a></li>
+                    <li><a href="bag.html"><ion-icon name="bag-outline"></ion-icon></a></li>
+                </ul>
+            </nav>
+
+        </header>
+
+        <section class="hero_sec">
+            <article>
+                <h1>Coffee of the month:<br> Mío Lanea.</h1>
+                <p>Buy three bags get 15% off.</p>
+                <div class="box-1">
+                    <div class="btn btn1">
+                        <a href="#">SHOP NOW</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="product-months">
+            <div class="slide">
+
+                <div class="item" style="background-image: url(assets/img/coffee-1.png);">
+                    <div class="content">
+                        <div class="name">Espresso</div>
+                        <div class="des">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ab, eum!</div>
+                        <button><a href="#">Buy Now</a></button>
+                    </div>
+                </div>
+                <div class="item" style="background-image: url(assets/img/coffee-2.png);">
+                    <div class="content">
+                        <div class="name">Ristretto</div>
+                        <div class="des">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ab, eum!</div>
+                        <button><a href="#">Buy Now</a></button>
+                    </div>
+                </div>
+                <div class="item" style="background-image: url(assets/img/coffee-3.png);">
+                    <div class="content">
+                        <div class="name">Americano</div>
+                        <div class="des">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ab, eum!</div>
+                        <button><a href="#">Buy Now</a></button>
+                    </div>
+                </div>
+                <div class="item" style="background-image: url(assets/img/coffee-4.png);">
+                    <div class="content">
+                        <div class="name">Long Black</div>
+                        <div class="des">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ab, eum!</div>
+                        <button><a href="#">Buy Now</a></button>
+                    </div>
+                </div>
+                <div class="item" style="background-image: url(assets/img/coffee-7.png);">
+                    <div class="content">
+                        <div class="name">Latte</div>
+                        <div class="des">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ab, eum!</div>
+                        <button><a href="#">Buy Now</a></button>
+                    </div>
+                </div>
+                <div class="item" style="background-image: url(assets/img/coffee-6.png);">
+                    <div class="content">
+                        <div class="name">Cappucino</div>
+                        <div class="des">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ab, eum!</div>
+                        <button><a href="#">Buy Now</a></button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="button">
+                <button class="prev"><i class="fa-solid fa-arrow-left"></i></button>
+                <button class="next"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
+        </section>
+
+        <section class="highlight">
+            <div>
+                <article>
+                    <img src="assets/img/waiter.png">
+                    <div class="content">
+                        <h2>Globally sourced. Locally crafted.</h2>
+                        <p>Cupped, tested, developed and roasted at our Coffee Lab right here in West Java</p>
+                    </div>
+                </article>
+                <article>
+                    <img src="assets/img/coffee-plant.png">
+                    <div class="content">
+                        <h2>Modern Coffee. Holistic approach.</h2>
+                        <p>it encappsulates the attention to detail, creativiy, and focus on provenance and quality.</p>
+                    </div>
+                </article>
+                <article>
+                    <img src="assets/img/coffee.png">
+                    <div class="content">
+                        <h2>Eighteen Houses, no two the same.</h2>
+                        <p>Each of our locations are designed to play a contemporary role in the Modern Coffee
+                            experience.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="definition" style="background-image: url(assets/img/coffee-shop.png)">
+            <div class="container">
+                <h1 class="swift-up-text">Coffee is a slow take on instant gratification. Thoughtful pours, rare flavour profiles and paraphernalia for your daily cup.</h1>
+                <button>
+                    <a href="about.html">ABOUT US</a>
+                </button>
+            </div>
+
+        </section>
+
+        <section class="highlight-2">
+            <div class="scroll">
+                <div class="articles">
+                    <article class="RightToLeft">
+                        <h1>COFFEE</h1>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ducimus obcaecati autem accusamus?
+                        </p>
+                    </article>
+                    <article class="RightToLeft">
+                        <h1>COFFEE</h1>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ducimus obcaecati autem accusamus?
+                        </p>
+                    </article>
+                    <article class="RightToLeft">
+                        <h1>COFFEE</h1>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ducimus obcaecati autem accusamus?
+                        </p>
+                    </article>
+                    <article class="RightToLeft">
+                        <h1>COFFEE</h1>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ducimus obcaecati autem accusamus?
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="our-location">
+            <img src="assets/img/cafe-3.png">
+            <div class="content">
+                <article>
+                    <h1>Visit Us</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, rerum facilis voluptatum dicta
+                        culpa eius nesciunt labore sapiente doloribus eaque vero quis cumque quidem voluptatibus,
+                        cupiditate voluptates maxime id perspiciatis!</p>
+                    <button>
+                        <a href="https://maps.app.goo.gl/yjBM7eN2c7zAbTp16">OUR LOCATIONS</a>
+                    </button>
+                </article>
+                <div class="image-container">
+                    <img src="assets/img/cafe-5.png">
+                    <img src="assets/img/cafe-1.png" alt="">
+                </div>
+            </div>
+        </section>
+
+        <section class="inbox">
+            <div class="content">
+                <h1 id="text">Proudly originating in a former 19th century watch house on London's famous Bermondsey
+                    Stree.</h1>
+            </div>
+            <hr>
+            <div class="content">
+                <h2>Perk up your inbox</h2>
+                <p>Become a subscriber and enjoy 10% off your first order plus access to the hottest coffee beans while
+                    they’re still cooling.</p>
+                <form action="" method="POST">
+                    <input type="email" placeholder="Enter your email address.">
+                    <ion-icon name="arrow-forward-outline"></ion-icon>
+                </form>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <div class="menu-footer">
+            <div class="social-media">
+                <h1>Social Media.</h1>
+                <div class="icon">
+                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-youtube"></ion-icon></a>
+                </div>
+            </div>
+            <div class="content-footer">
+                <div class="row">
+                    <h2>Locations.</h2>
+                    <div><a href="#">FIND OUR HOUSES.</a></div>
+                </div>
+                <div class="row">
+                    <h2>Shop.</h2>
+                    <div>
+                        <a href="#">COFFEE.</a>
+                        <a href="#">PODS.</a>
+                    </div>
+                </div>
+                <div class="row">
+                    <h2>Enquiries.</h2>
+                    <div>
+                        <a href="contact_us.html">CONTACT.</a>
+                        <a href="about.html">ABOUT.</a>
+                    </div>
+                </div>
+                <div class="row">
+                    <h2>Info.</h2>
+                    <div>
+                        <a href="#">OUR STORY.</a>
+                        <a href="#">FAQS.</a>
+                        <a href="#">RETURNS.</a>
+                        <a href="#">SHIPPING.</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p>&copy; 2024 | CoffeeHouse</p>
+    </footer>
+
+    <!-- ion icon -->
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@latest/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://cdn.jsdelivr.net/npm/ionicons@latest/dist/ionicons/ionicons.js"></script>
+
+    <!-- JQUERY CDN LINK -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <!-- SLICK SLIDER LINK -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+
+    <!-- My Js -->
+    <script src="js/script.js"></script>
+    <script src="js/script_2.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoffeeHouse | Product</title>
+
+    <!-- My CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- My Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Oswald&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@500&display=swap" rel="stylesheet">
+    <!--Font Awesome CDN-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <main>
+        <header class="navbar-container" id="navbar">
+            <nav class="nav-left">
+                <ul>
+                    <li><a href="product.html">All products</a></li>
+                    <li><a href="3">Coffee</a>
+                        <div class="dropdown-icon">
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <ul class="submenu coffee">
+                            <h2>Coffee</h2>
+                            <li><a href="coffee.html">Shop all</a></li>
+                            <li><a href="trending_coffees.html">Trending coffees</a></li>
+                            <li><a href="#">Subcribe & Save</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Dessert</a>
+                        <div class="dropdown-icon">
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <ul class="submenu equipment">
+                            <h2>Dessert</h2>
+                            <li><a href="dessert.html">Shop all</a></li>
+                            <li><a href="ice_cream.html">Ice cream</a></li>
+                            <li><a href="cake.html">Cake</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="https://maps.app.goo.gl/yjBM7eN2c7zAbTp16">Location</a>
+                    </li>
+
+                </ul>
+            </nav>
+            <div class="logo">
+                <a href="index.html">C<img src="assets/img/logo-coffee.png" alt="">ffee</a>
+            </div>
+            <nav class="nav-right">
+                <ul>
+                    <li><a href="profile.html"><ion-icon name="person-outline"></ion-icon></a></li>
+                    <li><a href="#"><ion-icon name="search-outline"></ion-icon></a></li>
+                    <li><a href="#"><ion-icon name="bag-outline"></ion-icon></a></li>
+                </ul>
+            </nav>
+
+        </header>
+        <section class="register">
+            <div class="main swipe-in">  	
+                <input type="checkbox" id="chk" aria-hidden="true">
+        
+                    <div class="signup">
+                        <form>
+                            <label class="title" for="chk" aria-hidden="true">Sign up</label>
+                            <input type="text" name="txt" placeholder="User name" required="">
+                            <input type="email" name="email" placeholder="Email" required="">
+                            <input type="password" name="pswd" placeholder="Password" required="">
+                            <button class="button_register">Sign up</button>
+                        </form>
+                    </div>
+        
+                    <div class="login">
+                        <form>
+                            <label class="title" for="chk" aria-hidden="true">Login</label>
+                            <input type="email" name="email" placeholder="Email" required="">
+                            <input type="password" name="pswd" placeholder="Password" required="">
+                            <button class="button_login">Login</button>
+                        </form>
+                    </div>
+            </div>
+        </section>
+        
+        
+        <section class="inbox">
+                <div class="content">
+                    <h1 id="text">Proudly originating in a former 19th century watch house on London's famous Bermondsey Stree.</h1>
+                </div>
+            <hr>
+            <div class="content">
+                <h2>Perk up your inbox</h2>
+                <p>Become a subscriber and enjoy 10% off your first order plus access to the hottest coffee beans while
+                    they’re still cooling.</p>
+                <form action="" method="POST">
+                    <input type="email" placeholder="Enter your email address.">
+                    <ion-icon name="arrow-forward-outline"></ion-icon>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+        <footer>
+            <div class="menu-footer">
+                <div class="social-media">
+                    <h1>Social Media.</h1>
+                    <div class="icon">
+                        <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-youtube"></ion-icon></a>
+                    </div>
+                </div>
+                <div class="content-footer">
+                    <div class="row">
+                        <h2>Locations.</h2>
+                        <div><a href="#">FIND OUR HOUSES.</a></div>
+                    </div>
+                    <div class="row">
+                        <h2>Shop.</h2>
+                        <div>
+                            <a href="#">COFFEE.</a>
+                            <a href="#">PODS.</a>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <h2>Enquiries.</h2>
+                        <div>
+                            <a href="#">CONTACT.</a>
+                            <a href="#">ABOUT.</a>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <h2>Info.</h2>
+                        <div>
+                            <a href="#">OUR STORY.</a>
+                            <a href="#">FAQS.</a>
+                            <a href="#">RETURNS.</a>
+                            <a href="#">SHIPPING.</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p>&copy; 2024 | CoffeeHouse</p>
+        </footer>
+    
+        <!-- ion icon -->
+        <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@latest/dist/ionicons/ionicons.esm.js"></script>
+        <script nomodule src="https://cdn.jsdelivr.net/npm/ionicons@latest/dist/ionicons/ionicons.js"></script>
+    
+        <!-- JQUERY CDN LINK -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+        <!-- SLICK SLIDER LINK -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    
+        <!-- My Js -->
+        <script src="js/script.js"></script>
+<script>
+    // Event listener untuk masuk ke area kelas inbox
+document.querySelector('.inbox').addEventListener('mouseenter', function() {
+  startTextAnimation(); // Memulai animasi saat masuk ke area kelas inbox
+});
+
+// Fungsi untuk memulai animasi teks
+function startTextAnimation() {
+  var text = document.getElementById('text');
+  var newDom = '';
+  var animationDelay = 6;
+
+  if (text) { // Memastikan elemen dengan ID 'text' ada
+    for(let i = 0; i < text.innerText.length; i++) {
+        newDom += '<span class="char">' + (text.innerText[i] == ' ' ? '&nbsp;' : text.innerText[i])+ '</span>';
+    }
+
+    text.innerHTML = newDom;
+    var length = text.children.length;
+
+    for(let i = 0; i < length; i++) {
+        text.children[i].style['animation-delay'] = animationDelay * i + 'ms';
+    }
+  }
+}
+</script>
+
+    </body>
+    
+    </html>
